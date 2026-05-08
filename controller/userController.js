@@ -4,12 +4,12 @@ exports.getUsers = async (req, res) => {
   try {
     // Total users except admin
     const totalUsers = await pool.query(
-      "SELECT COUNT(*) FROM customers WHERE role != 'admin'"
+      "SELECT COUNT(*) FROM users WHERE role != 'admin'"
     );
 
     // Get all users except admin
     const users = await pool.query(
-      "SELECT * FROM customers WHERE role != 'admin' ORDER BY id DESC"
+      "SELECT * FROM users WHERE role != 'admin' ORDER BY id DESC"
     );
 
     res.status(200).json({

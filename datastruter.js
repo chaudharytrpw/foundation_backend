@@ -1,8 +1,5 @@
 
-
-
-
-// CREATE TABLE customers (
+// CREATE TABLE users (
 //     id SERIAL PRIMARY KEY,
 //     name VARCHAR(100) NOT NULL,
 //     phone VARCHAR(15),
@@ -22,16 +19,6 @@
 
 
 
-// CREATE TABLE campaigns (
-//     id SERIAL PRIMARY KEY,
-//     title VARCHAR(200) NOT NULL,
-//     description TEXT,
-//     target_amount NUMERIC(12,2),
-//     collected_amount NUMERIC(12,2) DEFAULT 0,
-//     status VARCHAR(20) DEFAULT 'active'
-//         CHECK (status IN ('active', 'completed'))
-// );
-
 
 
 
@@ -50,3 +37,9 @@
 
 //     donated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 // );
+
+
+
+
+
+  
